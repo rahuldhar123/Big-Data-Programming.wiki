@@ -19,6 +19,14 @@
 
 **Output:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/Output1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/Output2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/output3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/3.JPG)
+
 **Configurations:**
 
 1.
