@@ -9,6 +9,8 @@
 3.Using use case 1 Count the frequency of characters in the given input with Map-Reduce algorithm.
 
 **Features:** 
+1. Output of the #2 problem are copied to different file using 'MultipleOutput' feature i.e even and odd data to 
+   respective different files.
 
 **Input:**
 
@@ -32,6 +34,7 @@
     * Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish
 2. export the project as a jar file using the following steps:
     * RightClick on projectName>Export>java>jar file>browse>finish.
+
 **Limitations:**
 
 1. Word-Count and Character-Count both are case-sensitive.
