@@ -29,7 +29,7 @@
 
 **Configurations:**
 
-1.
+1. While creating the project in Eclipse, We configured all the JAR files and Libraries. 
 
 **Limitations:**
 
