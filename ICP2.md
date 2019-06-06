@@ -27,7 +27,11 @@
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/3.JPG)
 
 **Configurations:**
-
+1. create the project and add the JAR files to it using the following steps:
+    * create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
+    * Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish
+2. export the project as a jar file using the following steps:
+    * RightClick on projectName>Export>java>jar file>browse>finish.
 **Limitations:**
 
 1. Word-Count and Character-Count both are case-sensitive.
