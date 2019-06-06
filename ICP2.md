@@ -8,8 +8,7 @@
 
 3.Using use case 1 Count the frequency of characters in the given input with Map-Reduce algorithm.
 
-**Features:**
-
+**Features:** 
 
 **Input:**
 
@@ -28,8 +27,6 @@
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/3.JPG)
 
 **Configurations:**
-
-1. While creating the project in Eclipse, We configured all the JAR files and Libraries. 
 
 **Limitations:**
 
