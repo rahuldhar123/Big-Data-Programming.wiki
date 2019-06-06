@@ -13,6 +13,10 @@
 
 **Input:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/1.JPG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP2/Screenshots/2.JPG)
+
 **Output:**
 
 **Configurations:**
