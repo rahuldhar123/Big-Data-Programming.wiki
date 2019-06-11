@@ -19,14 +19,14 @@
 
 **Configurations:**
 1. create the project and add the JAR files to it using the following steps:
-    * create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
+    * create new java project > file > ProjectStructure > modules > Dependencies > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
     * Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish
 2. export the project as a jar file using the following steps:
-    * RightClick on projectName>Export>java>jar file>browse>finish.
+    * file > ProjectStructure > Artifacts > Add Jar file.
 
 **Limitations:**
 
-1. Word-Count and Character-Count both are case-sensitive.
+
 
 **References:**
 
