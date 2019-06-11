@@ -5,7 +5,8 @@
 1. Create a Map-Reduce Program to perform the task of matrix multiplication.
 
 **Features:** 
-1. Two separate input files are passed separately.
+
+1. Two input files are passed separately and retrieved using command " hadoop jar /home/cloudera/IdeaProjects/MatrixMultiplication/out/artifacts/MatrixMultiplication_jar/MatrixMultiplication.jar/ MatrixMultiplication /ICP3/input/* /ICP3/output2/
 
 **Input:**
 
@@ -26,7 +27,7 @@
 
 **Limitations:**
 
-
+*  It can perform matrix multiplication for limited matrix count.
 
 **References:**
 
