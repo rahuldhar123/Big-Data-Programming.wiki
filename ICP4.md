@@ -16,26 +16,25 @@
 
 **Input:**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/M%20Input.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/N%20input.PNG)
 
 **Output:**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/Output.PNG)
+
 
 **Configurations:**
-1. create the project and add the JAR files to it using the following steps:
-    * create new java project > file > ProjectStructure > modules > Dependencies > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
-    * Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish
-2. export the project as a jar file using the following steps:
-    * file > ProjectStructure > Artifacts > Add Jar file.
+
+1. Launch Cloudera Manager Express using the command in terminal as /sudo/home/cloudera/cloudera-manager --Express --force
+
+2.Open Cloudera manager from web browser and start all the services.
 
 **Limitations:**
 
-*  It can perform matrix multiplication for limited matrix count.
+*  
 
 **References:**
 
-1.https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
+1. https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
+
+2. https://hive.apache.org/
 
