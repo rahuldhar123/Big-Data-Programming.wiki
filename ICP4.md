@@ -12,7 +12,7 @@
 
 **Features:** 
 
-1. Two input files are passed separately and retrieved using command " hadoop jar /home/cloudera/IdeaProjects/MatrixMultiplication/out/artifacts/MatrixMultiplication_jar/MatrixMultiplication.jar/ MatrixMultiplication /ICP3/input/* /ICP3/output2/
+1. 
 
 **Input:**
 
@@ -26,7 +26,7 @@
 
 1. Launch Cloudera Manager Express using the command in terminal as /sudo/home/cloudera/cloudera-manager --Express --force
 
-2.Open Cloudera manager from web browser and start all the services.
+2. Open Cloudera manager from web browser and start all the services.
 
 **Limitations:**
 
