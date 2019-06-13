@@ -12,7 +12,9 @@
 
 **Features:** 
 
-1. 
+1. MapReduce processes are run hassle free without much coding but with simple HIVEQL queries.
+
+2. Easier accessing of HDFS data since it is not procedural flow.
 
 **Input:**
 
@@ -56,7 +58,9 @@
 
 **Limitations:**
 
-*  
+*  Query Manipulations are not flexible using hive.
+
+*  Nulls and NULL values handling is complicated.
 
 **References:**
 
