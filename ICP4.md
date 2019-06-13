@@ -16,7 +16,11 @@
 
 **Input:**
 
-
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/Table1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol1stquery.JPG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol2ndquery.JPG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol3rdquery.JPG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol4thquery.JPG)
 
 
 **Output:**
