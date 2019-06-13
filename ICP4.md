@@ -18,25 +18,34 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/Table1.PNG)
 
+**Query1:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol1stquery.JPG)
 
+**Query2:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol2ndquery.JPG)
 
+**Query3:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol3rdquery.JPG)
 
+**Query4:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/petrol4thquery.JPG)
 
 
 **Output:**
 
+**Query1:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/Olympics1stquery.JPG)
 
+**Query2:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/olympics2ndquery.JPG)
 
+**Query3:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/olympics3rdquery.JPG)
 
+**Query4:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/olympics4thquery.JPG)
 
+**Query5:**
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP4/Screenshots/olympics5thquery.JPG)
 
 **Configurations:**
