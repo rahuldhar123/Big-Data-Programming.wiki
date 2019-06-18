@@ -50,6 +50,30 @@
 
 **Use Case-2:**
 
+**2.1**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.1.PNG)
+
+**2.2**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.2.PNG)
+
+**2.3**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.3.PNG)
+
+**2.4**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.4.PNG)
+
+**2.5**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.5.PNG)
+
+**2.6**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.6.PNG)
+
 **Use Case-3:**
 
 
