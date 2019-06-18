@@ -94,7 +94,7 @@
 
 1. Launch mysql service using command : sudo service mysqld start.
 
-2.Enter the Mysql shell using command : mysql -u root -pcloudera.
+2. Enter the Mysql shell using command : mysql -u root -pcloudera.
 
 **Limitations:**
 
@@ -107,4 +107,6 @@
 1. https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
 
 2. https://hive.apache.org/
+
+3. https://sqoop.apache.org/docs/1.4.2/SqoopUserGuide.html
 
