@@ -76,6 +76,17 @@
 
 **Use Case-3:**
 
+**3.1**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.1.PNG)
+
+**3.2**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.2.PNG)
+
+**3.3**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.3.PNG)
 
 **Configurations:**
 
