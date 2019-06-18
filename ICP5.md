@@ -32,8 +32,6 @@
 
 2.Enter the Mysql shell using command : mysql -u root -pcloudera
 
-
-
 **Limitations:**
 
 *  Query Manipulations are not flexible using hive.
