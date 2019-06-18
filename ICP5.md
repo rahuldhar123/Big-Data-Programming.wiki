@@ -16,14 +16,14 @@
 
 **Features:** 
 
-
-**Input:**
-
-
-
-
 **Output:**
 
+**Use Case-1:**
+
+
+**Use Case-2:**
+
+**Use Case-3:**
 
 
 **Configurations:**
