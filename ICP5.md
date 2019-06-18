@@ -16,6 +16,8 @@
 
 **Features:** 
 
+1.Saved the query results into Hive tables and visualized few results in HUE.
+
 **Output:**
 
 **Use Case-1:**
@@ -90,9 +92,9 @@
 
 **Configurations:**
 
-1. Launch mysql service using command : sudo service mysqld start
+1. Launch mysql service using command : sudo service mysqld start.
 
-2.Enter the Mysql shell using command : mysql -u root -pcloudera
+2.Enter the Mysql shell using command : mysql -u root -pcloudera.
 
 **Limitations:**
 
