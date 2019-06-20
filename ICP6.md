@@ -72,13 +72,15 @@
 
 **Configurations:**
 
-.
+1. solrctl instancedir -- generate <Directory Location> - Use this command to generate new instance.
+
+2. solrctl instancedir -- create <collection_name> - To upload the contents of instance directory to Zookeeper.
+
+3. solrctl collection -- create <collection_name> - Used to create new collection.
 
 **Limitations:**
 
 1. Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
-
-2. 
 
 **References:**
 
