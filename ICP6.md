@@ -74,13 +74,11 @@
 
 **Limitations:**
 
+1.
 
+2.
 
 **References:**
 
-1. https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
-
-2. https://hive.apache.org/
-
-3. https://sqoop.apache.org/docs/1.4.2/SqoopUserGuide.html
+1. https://lucene.apache.org/solr/
 
