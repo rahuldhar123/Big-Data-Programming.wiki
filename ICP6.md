@@ -29,19 +29,19 @@
 
 **21**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/21.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/21.PNG)
 
 **23**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/23.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/23.PNG)
 
 **24**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/24.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/24.PNG)
 
 **5**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/5.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/5.PNG)
 
 
 **Use Case-2:**
