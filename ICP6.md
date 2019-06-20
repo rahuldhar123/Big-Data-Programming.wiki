@@ -4,7 +4,8 @@
 
 1. ICP question: Execute any 5 queries on the given film dataset 
 
-2. ICP question: Execute any 5 queries on the given books dataset 
+2. ICP question: Execute any 5 queries on the given books dataset.
+ 
 **Bonus:**
 
 1. Use a new dataset or existing dataset
@@ -46,55 +47,34 @@
 
 **Use Case-2:**
 
-**2.1**
+**1**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/films/1.PNG)
 
-**2.2**
+**2**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.2.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/films/2.PNG)
 
-**2.3**
+**3**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.3.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/films/3.PNG)
 
-**2.4**
+**4**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.4.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/films/4.PNG)
 
-**2.5**
+**5**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.5.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/films/5.PNG)
 
-**2.6**
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/2.6.PNG)
-
-**Use Case-3:**
-
-**3.1**
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.1.PNG)
-
-**3.2**
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.2.PNG)
-
-**3.3**
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP5/Screenshots/3.3.PNG)
 
 **Configurations:**
 
-1. Launch mysql service using command : sudo service mysqld start.
-
-2. Enter the Mysql shell using command : mysql -u root -pcloudera.
+.
 
 **Limitations:**
 
-*  Query Manipulations are not flexible using hive.
 
-*  Nulls and NULL values handling is complicated.
 
 **References:**
 
