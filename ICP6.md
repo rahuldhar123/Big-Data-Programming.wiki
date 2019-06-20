@@ -21,11 +21,11 @@
 
 **11**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/11.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/11.PNG)
 
 **12**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/Screenshots/books/12.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP6/books/12.PNG)
 
 **21**
 
