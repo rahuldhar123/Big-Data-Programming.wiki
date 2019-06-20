@@ -2,9 +2,9 @@
 
 **Problem Statements:**
 
-1. ICP question: Execute any 5 queries on the given film dataset 
+1. ICP1 question: Execute any 5 queries on the given film dataset 
 
-2. ICP question: Execute any 5 queries on the given books dataset.
+2. ICP2 question: Execute any 5 queries on the given books dataset.
  
 **Bonus:**
 
