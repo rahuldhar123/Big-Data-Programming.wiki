@@ -14,7 +14,9 @@
 
 **Features:** 
 
-1.
+1. Advanced Full-Text Search Capabilities.
+
+2. Near Real-Time Indexing.
 
 **Output:**
 
@@ -74,11 +76,15 @@
 
 **Limitations:**
 
-1.
+1. Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
 
-2.
+2. 
 
 **References:**
 
 1. https://lucene.apache.org/solr/
+
+2. https://www.cloudera.com/documentation/enterprise/5-12-x/topics/search_deploy_search_solrcloud.html
+
+3. https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
 
