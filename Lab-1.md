@@ -145,6 +145,46 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/avg.PNG)
 
+**2. SOLR:**
+
+**Query-1:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Facet-male%2Bfemale.PNG)
+
+**Query-2:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Marvel%2Bfemale.PNG)
+
+**Query-3:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/blacksuperheroes.PNG)
+
+**Query-4:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/height%20range.PNG)
+
+**Query-5:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/human%2BDCComics.PNG)
+
+**Query-6:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/like_iron.PNG)
+
+**Query-7:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bfemale%2Bweight%2Bdesc.PNG)
+
+**Query-8:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bmale%2Bweight%2Bdesc.PNG)
+
+**Query-9:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/proximitysearch%2Bbeetle(2ndposition).PNG)
+
+**Query-10:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/yellow%2Bhuman.PNG)
 
 
 
