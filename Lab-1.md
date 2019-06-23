@@ -63,7 +63,7 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/output/Output.PNG)
 
-Usecase-2:
+**Usecase-2:**
 
 **Input:**
 
@@ -80,6 +80,72 @@ Usecase-2:
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountOutDir.JPG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountOutputhue.JPG)
+
+**Usecase-3:**
+
+**Hive:**
+
+**Query-1:** **Tiny Super-Hero:Marvel**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/Tinysuperheroes.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/Tinysuperheroes_op.PNG)
+
+**Query-2:** **Heaviest Super-Hero**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/heaviest%20superhero.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/heaviest%20superhero_op.PNG)
+
+**Query-3:** **Top 10 Super Hero Publishers**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/toppublisher.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/toppublisher_op.PNG)
+
+**Query-4:** **Dc Comics comparision**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/DC_gvsb_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/DC_goodVsbad.PNG)
+
+**Query-5:** **Trending Race**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/trendingrace_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/trendingrace.PNG)
+
+**Query-6:** **No Hair Super Hero'es**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/nohair_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/nohair_op.PNG)
+
+**Query-7:** **White Super Hero**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/white_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/whitesh.PNG)
+
+**Query-8:** **Male-female Count**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/malevsfemale_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/malevsfemale.PNG)
+
+**Query-9:** **Super Hero Eye Color**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/eyecol_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/eyecolor_op.PNG)
+
+**Query-10**: **Average Height and Weight of Super-Hero**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/avg_ip.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/avg.PNG)
+
+
 
 
 
