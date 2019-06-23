@@ -12,16 +12,16 @@
 
 **Assignment:**
 
-•	Hadoop Map-Reduce Algorithm: Implement Map Reduce algorithm for finding Facebook common friends’ problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2:Write a report including algorithm and result screenshots.
+•	**Hadoop Map-Reduce Algorithm:** Implement Map Reduce algorithm for finding Facebook common friends’ problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2:Write a report including algorithm and result screenshots.
 
-•	Use Case: Counting and Summing: There is a number of documents where each document is a set of terms. It is required to calculate a total number of occurrences of each term in all documents. Alternatively, it can be an arbitrary function of the terms. For instance, there is a log file where each record contains a response time and it is required to calculate an average response time. Implement Map-Reduce algorithm.
+•	**Use Case: Counting and Summing:** There is a number of documents where each document is a set of terms. It is required to calculate a total number of occurrences of each term in all documents. Alternatively, it can be an arbitrary function of the terms. For instance, there is a log file where each record contains a response time and it is required to calculate an average response time. Implement Map-Reduce algorithm.
 
-•	Considering one of the given use cases:
-1.	Hive Use-case:
+•	**Considering one of the given use cases:**
+1.	**Hive Use-case:**
      a. Create a Hive Table including Complex Data Types
      b. Use built-in functions in your queries
      c. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.
-2.	Solr Use-case:
+2.	**Solr Use-case:**
 a.	create a Solr Collection including our own Field Types
 b.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box. Implement at least 5 nested queries among the 10. 
 c.	Record the time execution for the queries.
