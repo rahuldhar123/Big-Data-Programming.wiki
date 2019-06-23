@@ -63,4 +63,24 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/output/Output.PNG)
 
+Usecase-2:
+
+**Input:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountInput1.JPG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountInput2.JPG)
+
+**Output:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCount1.JPG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountOutput.JPG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountOutDir.JPG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountOutputhue.JPG)
+
+
+
 
