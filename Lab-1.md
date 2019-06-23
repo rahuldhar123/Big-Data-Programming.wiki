@@ -54,8 +54,12 @@ The result after reduction is:
 
 •	When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
 
+**Input:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/mapper.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/reducer.PNG)
 
-
+**Output:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/Output.PNG)
 
 
