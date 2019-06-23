@@ -60,6 +60,7 @@ The result after reduction is:
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/reducer.PNG)
 
 **Output:**
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/Output.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/output/Output.PNG)
 
 
