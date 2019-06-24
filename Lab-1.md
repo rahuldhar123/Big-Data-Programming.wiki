@@ -165,42 +165,43 @@ Most trending eye color is Blue.
 
 **2. SOLR:**
 
-**Query-1:**
+**Query-1:** **Facet-Male and Female**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Facet-male%2Bfemale.PNG)
 
-**Query-2:**
+**Query-2:** **Marvel-Female**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Marvel%2Bfemale.PNG)
 
-**Query-3:**
+**Query-3:** **SuperHeroes-Black**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/blacksuperheroes.PNG)
 
-**Query-4:**
+**Query-4:** **Height Range**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/height%20range.PNG)
 
-**Query-5:**
+**Query-5:** **Human DC Comics**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/human%2BDCComics.PNG)
 
-**Query-6:**
+**Query-6:** **Filter on name:Iron**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/like_iron.PNG)
 
-**Query-7:**
+**Query-7:** **Marvel-female weight in descending order**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bfemale%2Bweight%2Bdesc.PNG)
 
-**Query-8:**
+**Query-8:** **Marvel-Male weight in descending order**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bmale%2Bweight%2Bdesc.PNG)
 
-**Query-9:**
+**Query-9:** **Proximity Search-Beetle **
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/proximitysearch%2Bbeetle(2ndposition).PNG)
 
-**Query-10:**
+**Query-10:** **Yellow Human**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/yellow%2Bhuman.PNG)
 
