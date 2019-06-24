@@ -261,3 +261,13 @@ $ solrctl collection --create <collection_name>
 3. Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
 
 **Contributions:**
+
+
+**References**
+
+1. https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
+
+2. https://hive.apache.org/
+
+3. https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
+
