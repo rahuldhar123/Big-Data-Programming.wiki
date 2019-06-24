@@ -279,6 +279,11 @@ $ solrctl collection --create <collection_name>
 
 **Contributions:**
 
+Rahul Dhamerla-7:
+
+Kruthika Channappa-1:
+
+Venkata Sai Kumar Seelapureddy-27:
 
 **References**
 
