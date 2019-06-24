@@ -6,7 +6,7 @@
 
 1. Rahul Dhamerla
 
-2. Kruthika Channappa
+2. Kruthika Basvankote Channappa
 
 3. Venkata Sai Kumar Seelapureddy
 
