@@ -165,23 +165,23 @@ Most trending eye color is Blue.
 
 **2. SOLR:**
 
-**Query-1:** **Facet-Male and Female**
+**Query-1:** **Facet - Gender count**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Facet-male%2Bfemale.PNG)
 
-**Query-2:** **Marvel-Female**
+**Query-2:** **Marvel Comics Female Superheroes**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Marvel%2Bfemale.PNG)
 
-**Query-3:** **SuperHeroes-Black**
+**Query-3:** **Black SuperHeroes count**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/blacksuperheroes.PNG)
 
-**Query-4:** **Height Range**
+**Query-4:** **Height Range of superheroes from 100-200**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/height%20range.PNG)
 
-**Query-5:** **Human DC Comics**
+**Query-5:** **DC Comics suoerheroes in Human race**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/human%2BDCComics.PNG)
 
@@ -189,11 +189,11 @@ Most trending eye color is Blue.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/like_iron.PNG)
 
-**Query-7:** **Marvel-female weight in descending order**
+**Query-7:** **Marvel Comics-female weight in descending order**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bfemale%2Bweight%2Bdesc.PNG)
 
-**Query-8:** **Marvel-Male weight in descending order**
+**Query-8:** **Marvel Comics-Male weight in descending order**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bmale%2Bweight%2Bdesc.PNG)
 
@@ -201,7 +201,7 @@ Most trending eye color is Blue.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/proximitysearch%2Bbeetle(2ndposition).PNG)
 
-**Query-10:** **Yellow Human**
+**Query-10:** **Human race with yellow eyecolor**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/yellow%2Bhuman.PNG)
 
