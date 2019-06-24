@@ -91,11 +91,16 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/Tinysuperheroes_op.PNG)
 
+There are 64 tiny super heroes. 
+
 **Query-2:** **Heaviest Super-Hero**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/heaviest%20superhero.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/heaviest%20superhero_op.PNG)
+
+Heaviest hero is sasquatch  with weight of 900kgs!!
+
 
 **Query-3:** **Top 10 Super Hero Publishers**
 
@@ -103,7 +108,10 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/toppublisher_op.PNG)
 
-**Query-4:** **Dc Comics comparision**
+Marvel Comics tops the list of top super hero publishers!!
+
+
+**Query-4:** **Good vs Bad DC Comics comparision**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/DC_gvsb_ip.PNG)
 
@@ -115,11 +123,17 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/trendingrace.PNG)
 
-**Query-6:** **No Hair Super Hero'es**
+Human Race tops the trending race super hero list!!.
+
+
+**Query-6:** **Good Bald Super Heroes**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/nohair_ip.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/nohair_op.PNG)
+
+Clearly, most Bald super heroes are good :-D !!.
+
 
 **Query-7:** **White Super Hero**
 
@@ -133,11 +147,15 @@ The result after reduction is:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/malevsfemale.PNG)
 
+Clearly, there are more female super heroes characters to be created by Marvel Comics!!
+
 **Query-9:** **Super Hero Eye Color**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/eyecol_ip.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Hive/eyecolor_op.PNG)
+
+Most trending eye color is Blue.
 
 **Query-10**: **Average Height and Weight of Super-Hero**
 
