@@ -36,25 +36,42 @@
 
 **Approaches/Methods:**
 
-**Usecase-1:**Assume the friends are stored as Person -> [List of Friends], our friends list is then
+**Usecase-1:** Assume the friends are stored as Person -> [List of Friends], our friends list is then
+
 A -> B C D,
+
 B -> A C D E,
+
 C -> A B D E,
-D -> A B C E, E -> A B C D 
+
+D -> A B C E,
+E -> A B C D 
+
 The result after reduction is:
+
 (A B) -> (C D),
+
 (A C) -> (B D),
+
 (A D) -> (B C),
+
 (B C) -> (A D E),
+
 (B D) -> (A C E),
+
 (B E) -> (C D),
+
 (C D) -> (A B E),
+
 (C E) -> (B D),
+
 (D E) -> (B C).
+
 
 •	When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
 
 **Input:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/mapper.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Mutual%20Friend/reducer.PNG)
