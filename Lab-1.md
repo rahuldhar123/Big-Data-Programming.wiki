@@ -205,7 +205,37 @@ Most trending eye color is Blue.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/yellow%2Bhuman.PNG)
 
+**Configurations**
 
+1.create the project and add the JAR files to it using the following steps:
+
+*create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
+
+*Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish.
+
+2.Export the project as a jar file using the following steps:
+
+*RightClick on projectName>Export>java>jar file>browse>finish.
+
+3.Launch Cloudera Manager Express using the command in terminal 
+"/sudo/home/cloudera/cloudera-manager --Express --force"
+
+4.Open Cloudera manager from the web browser and start all the services.(Check for the green circles behind all services)
+
+5.start writing HIVE commands.
+
+6.To generate a template instance directory, run the following command:
+
+  solrctl instancedir --generate <Directory Location>
+
+7. After you completing the configuration, you can make it available to Solr by running the following command, which 
+  uploads the contents of the instance directory to ZooKeeper:
+
+solrctl instancedir --create <collection_name>
+
+8.Create a collection using the following command:
+
+$ solrctl collection --create <collection_name>
 
 
 
