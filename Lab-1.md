@@ -207,6 +207,8 @@ Most trending eye color is Blue.
 
 **Configurations**
 
+**Hadoop Configurations**
+
 1.create the project and add the JAR files to it using the following steps:
 
 *create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
@@ -217,6 +219,8 @@ Most trending eye color is Blue.
 
 *RightClick on projectName>Export>java>jar file>browse>finish.
 
+**Hive Configurations**
+
 3.Launch Cloudera Manager Express using the command in terminal 
 "/sudo/home/cloudera/cloudera-manager --Express --force"
 
@@ -224,12 +228,14 @@ Most trending eye color is Blue.
 
 5.start writing HIVE commands.
 
+**SOLR Configurations**
+
 6.To generate a template instance directory, run the following command:
 
   solrctl instancedir --generate <Directory Location>
 
 7. After you completing the configuration, you can make it available to Solr by running the following command, which 
-  uploads the contents of the instance directory to ZooKeeper:
+  uploads the contents of the instance directory to Zoo-Keeper:
 
 solrctl instancedir --create <collection_name>
 
@@ -238,4 +244,7 @@ solrctl instancedir --create <collection_name>
 $ solrctl collection --create <collection_name>
 
 
+**Limitations:**
 
+
+**Contributions:**
