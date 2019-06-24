@@ -246,5 +246,18 @@ $ solrctl collection --create <collection_name>
 
 **Limitations:**
 
+**Hive:**
+
+1. Query Manipulations are not flexible using hive.
+
+2. Nulls and NULL values handling is complicated
+
+**SOLR:**
+
+1. Reconfiguration if the master is lost.
+
+2. Complicated load balance and management.
+
+3. Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
 
 **Contributions:**
