@@ -319,13 +319,31 @@ $ solrctl collection --create <collection_name>
 
 3. Cloudera Search supports one instance of the Apache Solr service on each host in a cluster. Using multiple Solr instances on a host is not supported.
 
-**Contributions:**
+**Contributions:** ( Querries numbers are according to the [Querries.txt](https://github.com/rahuldhar123/Big-Data-Programming/blob/master/Lab-1/Hive%20queries.txt) file)
 
 Rahul Dhamerla-7:
 
+1. Mapper part of MutualFriend task
+
+2.Hive: 1,4,6
+
+3.solr:2,4,5
+
 Kruthika Channappa-1:
 
+1. Reducer part of MutualFriend Task and MultipleOutput functionality in counting and summing
+
+2.Hive: 2,5,10
+
+3.solr: 1,3,6,8
+
 Venkata Sai Kumar Seelapureddy-27:
+
+1.Mapper (Mutltiple inputs) and reducer part of count and summing task
+
+2.Hive: 1,3,6,9
+
+3.solr: 7,9,10
 
 **References**
 
