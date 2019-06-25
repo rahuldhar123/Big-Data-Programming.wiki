@@ -34,6 +34,8 @@
 
      c.	Record the time execution for the queries.
 
+**Youtube Link:** [video link](https://youtu.be/9vutNFeX_fQ)
+
 **Approaches/Methods:**
 
 **Usecase-1:** Assume the friends are stored as Person -> [List of Friends], our friends list is then
