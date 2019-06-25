@@ -20,7 +20,11 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 **Features:** 
 
+1. Fault tolerant
 
+2. No single point of failure.
+
+3. Data replication and can be clustered into multiple data center
 
 **Output:**
 
@@ -50,12 +54,32 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 **Configurations:**
 
-.
+1. Check whether java and python(version 2.7 is preferred) are installed on the system and check for the versions using command:
+
+* Java -version 
+
+* python --version
+
+2. Download the latest Cassandra version from Apache Cassandra website and set the path accordingly.
+
+3. Run cassandra.bat -f in command prompt(Admininstrator mode).
+
+4. open another cmd and run "cqlsh" and create keyspace and execute the queries in CQL.
+
 
 **Limitations:**
 
+1. No Ad-hoc queries.
 
+2. No aggregations.
+
+3. performance is low.
+
+4. No Join and subquery support and there is no cursor support.
 
 **References:**
 
+1. https://wiki.apache.org/cassandra/
+
+2. https://tutorialspoint.com/
 
