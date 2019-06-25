@@ -12,7 +12,7 @@
 
 **Assignment:**
 
-•	**Hadoop Map-Reduce Algorithm:** Implement Map Reduce algorithm for finding Facebook common friends’ problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2:Write a report including algorithm and result screenshots.
+•	**Facebook-Mutual Friend:** Implement Map Reduce algorithm for finding Facebook common friends’ problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2:Write a report including algorithm and result screenshots.
 
 •	**Use Case: Counting and Summing:** There is a number of documents where each document is a set of terms. It is required to calculate a total number of occurrences of each term in all documents. Alternatively, it can be an arbitrary function of the terms. For instance, there is a log file where each record contains a response time and it is required to calculate an average response time. Implement Map-Reduce algorithm.
 
@@ -45,6 +45,7 @@ B -> A C D E,
 C -> A B D E,
 
 D -> A B C E,
+
 E -> A B C D 
 
 The result after reduction is:
@@ -69,6 +70,14 @@ The result after reduction is:
 
 
 •	When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
+
+**Mapper:**
+
+Made a mapper class as demonstrated as follows. Each line of the info record is divided based on "tab". The first part is the one with friends i.e the base user and the second part represents the list of friends which are separated by "," hence partitions=2.
+
+Reducer:
+
+In the reducer part, the data is processed in the key and value pairs i.e  base user and list of friends which is reduced to find the user and their mutual friends.
 
 **Input:**
 
