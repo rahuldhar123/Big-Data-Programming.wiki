@@ -75,9 +75,9 @@ The result after reduction is:
 
 Made a mapper class as demonstrated as follows. Each line of the info record is divided based on "tab". The first part is the one with friends i.e the base user and the second part represents the list of friends which are separated by "," hence partitions=2.
 
-Reducer:
+**Reducer:**
 
-In the reducer part, the data is processed in the key and value pairs i.e  base user and list of friends which is reduced to find the user and their mutual friends.
+In the reducer part, the data is processed in the key and value pairs i.e  base user and list of friends which is reduced to find the user and their mutual friends. Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation. A main method which is used to set mapper and reducer class which takes the input and produces the output.
 
 **Input:**
 
