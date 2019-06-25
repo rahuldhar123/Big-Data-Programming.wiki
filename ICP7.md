@@ -24,6 +24,10 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 **Output:**
 
+query-1:
+query-
+query-
+
 
 **Configurations:**
 
