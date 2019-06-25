@@ -24,10 +24,18 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 **Output:**
 
-query-1:
-query-
-query-
-
+**query-1:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-1.PNG)
+**query-2:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-2.PNG)
+**query-3:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-3.PNG)
+**query-4:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-4.PNG)
+**query-5:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-5.PNG)
+**query-6:**
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-6.PNG)
 
 **Configurations:**
 
