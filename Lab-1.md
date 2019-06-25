@@ -95,8 +95,12 @@ In the reducer part, the data is processed in the key and value pairs i.e  base 
 
 **Input:**
 
+In the mapper class, the Strings are split into tokens and forwarded to reducer in sorted key-value pairs.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountInput1.JPG)
 
+In the reducer class, aggregation is done on the unique key value pairs and written into individual output files for each key-value pairs. MultipleOutput is used for this.
+ 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/Count%20and%20Sum/Lab1TermCountInput2.JPG)
 
 **Output:**
