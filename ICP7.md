@@ -24,17 +24,28 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 **Output:**
 
-**query-1:**
+**query-1:**  This query displays the employee_id,lastname,jobtitle,and hiredate of employees from employee table
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-1.PNG)
-**query-2:**
+
+**query-2:** This Query fetches the lastname,salary of the employees who are clerks.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-2.PNG)
-**query-3:**
+
+**query-3:** This Query fetches the lastname,job,salary of every employee joined on â€˜march 21,1996'
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-3.PNG)
-**query-4:**
+
+**query-4:** This query fetches the lastname and annual salary of all the employees.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-4.PNG)
-**query-5:**
+
+**query-5:** This query fetches the department and deptno for departments having deptno.>=20
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-5.PNG)
-**query-6:**
+
+**query-6:** This query fetches the employees' lastnames, salary and managerid of those employees whose salary is 50000 from employee table
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP7/Screenshots/query-6.PNG)
 
 **Configurations:**
