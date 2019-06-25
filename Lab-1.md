@@ -206,41 +206,61 @@ Most trending eye color is Blue.
 
 **Query-1:** **Facet - Gender count**
 
+This query shows the Gender Wise Count.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Facet-male%2Bfemale.PNG)
 
 **Query-2:** **Marvel Comics Female Superheroes**
+
+This query lists all the female marvel comics superheroes.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/Marvel%2Bfemale.PNG)
 
 **Query-3:** **Black SuperHeroes count**
 
+This query lists all the black marvel superheroes.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/blacksuperheroes.PNG)
 
 **Query-4:** **Height Range of superheroes from 100-200**
+
+This query list all the superheroes with height range from 100 to 200.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/height%20range.PNG)
 
 **Query-5:** **DC Comics suoerheroes in Human race**
 
+This query lists all the DC comics superheroes.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/human%2BDCComics.PNG)
 
 **Query-6:** **Filter on name:Iron**
+
+This query lists the superheroes with their name containing Iron.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/like_iron.PNG)
 
 **Query-7:** **Marvel Comics-female weight in descending order**
 
+This query lists the weights of female superheroes in descending order.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bfemale%2Bweight%2Bdesc.PNG)
 
 **Query-8:** **Marvel Comics-Male weight in descending order**
+
+This query lists the weights of male superheroes in descending order.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/marvel%2Bmale%2Bweight%2Bdesc.PNG)
 
 **Query-9:** **Proximity Search-Beetle **
 
+This query gives proximity search for the word beetle with proximity 2.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/proximitysearch%2Bbeetle(2ndposition).PNG)
 
 **Query-10:** **Human race with yellow eyecolor**
+
+This query lists the comics human characters with yellow eye color.
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Lab-1/Screenshots/SOLR/yellow%2Bhuman.PNG)
 
