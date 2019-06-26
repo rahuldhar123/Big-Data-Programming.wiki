@@ -73,7 +73,7 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 2. No aggregations.
 
-3. performance is low.
+3. unpredictable performance.
 
 4. No Join and subquery support and there is no cursor support.
 
