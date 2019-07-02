@@ -15,7 +15,7 @@
 
 **Output:**
 
-Transformations:
+**Transformations:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/transformations.PNG)
 
@@ -23,15 +23,14 @@ Transformations:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output1.PNG)
 
-Actions:
+**Actions:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/actions.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output-2.PNG)
 
 
-
-Secondary_Sort:
+**Secondary_Sort:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-1.PNG)
 
@@ -57,5 +56,5 @@ Secondary_Sort:
 
 **References:**
 
-
+1. https://spark.apache.org/documentation.html
 
