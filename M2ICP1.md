@@ -13,7 +13,19 @@
 
 **Output:**
 
+Transformations:
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/transformations.PNG)
+
+Actions:
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/actions.PNG)
+
+Secondary_Sort:
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-2.PNG)
 
 **Configurations:**
 
