@@ -9,7 +9,9 @@
 
 **Features:** 
 
+1. In-memory cluster computing.
 
+2. covers a wide range of workloads such as batch applications, iterative algorithms, interactive queries and streaming.
 
 **Output:**
 
@@ -17,15 +19,27 @@ Transformations:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/transformations.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/input1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output1.PNG)
+
 Actions:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/actions.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output-2.PNG)
+
+
 
 Secondary_Sort:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output3.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output3.2.PNG)
 
 **Configurations:**
 
@@ -37,6 +51,9 @@ Secondary_Sort:
 
 **Limitations:**
 
+1. No support for real-time processing
+
+2. Problem with small file, no dedicated File management system, Expensive
 
 **References:**
 
