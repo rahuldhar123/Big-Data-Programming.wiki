@@ -17,6 +17,11 @@
 
 **Configurations:**
 
+1. Install spark locally from the link : http://spark.apache.org/downloads.html
+
+2. Download the winutils.exe file
+
+3. Set path in the environment variables.
 
 **Limitations:**
 
