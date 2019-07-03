@@ -1,1 +1,34 @@
-In
+**In class Programming:** 1
+
+**Problem Statements:**
+
+1. **Merge-Sort Algorithm:** Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
+
+2. **Breadth First Search:** Implement Breadth First Search in Graph using Map Reduce in Apache Spark
+
+
+**Features:** 
+
+
+
+**Output:**
+
+
+
+**Configurations:**
+
+1. Install spark locally from the link : http://spark.apache.org/downloads.html
+
+2. Download the winutils.exe file
+
+3. Set path in the environment variables.
+
+**Limitations:**
+
+1. No support for real-time processing
+
+2. Problem with small file, no dedicated File management system, Expensive
+
+**References:**
+
+1. https://spark.apache.org/documentation.html
