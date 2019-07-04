@@ -12,7 +12,9 @@
 
 **Features:** 
 
+1. In-memory cluster computing.
 
+2. covers a wide range of workloads such as batch applications, iterative algorithms, interactive queries and streaming.
 
 **Output:**
 
