@@ -22,11 +22,13 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.2.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.3.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.4.PNG)
 
 **Configurations:**
 
