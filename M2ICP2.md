@@ -6,6 +6,8 @@
 
 2. **Breadth First Search:** Implement Breadth First Search in Graph using Map Reduce in Apache Spark
 
+**Bonus:**
+
 3.  **Depth First Search:**  Implement Depth First Search in Graph using Map Reduce in Apache Spark
 
 **Features:** 
