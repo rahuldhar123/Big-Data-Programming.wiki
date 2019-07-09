@@ -22,7 +22,11 @@
 
 **Features:** 
 
+* Immutable in nature : We can create DataFrame / RDD once but can’t change it. And we can transform a DataFrame / RDD  after applying transformations.
 
+* Lazy Evaluations: Which means that a task is not executed until an action is performed.
+
+* Distributed: RDD and DataFrame both are distributed in nature.
 
 **Output:**
 
@@ -44,12 +48,14 @@
 
 3. Set path in the environment variables.
 
+4. Download pycharm IDE and install all necessary packages like pyspark,numpy and pandas.
+
 **Limitations:**
 
-1. No support for real-time processing
 
-2. Problem with small file, no dedicated File management system, Expensive
 
 **References:**
 
-1. https://spark.apache.org/documentation.html
+1. https://spark.apache.org/docs/latest/sql-programming-guide.html
+
+2. https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.htm
