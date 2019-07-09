@@ -52,7 +52,9 @@
 
 **Limitations:**
 
+1. The compiler is not able to catch errors as the code refers to data attribute names. Errors are detected during the run time after the creation of query plans.
 
+2. It works better with Scala and very limited with Java.
 
 **References:**
 
