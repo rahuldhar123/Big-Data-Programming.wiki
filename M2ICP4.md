@@ -6,17 +6,24 @@
 
 2.**Spark Streamingfor TCP Socket:** Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 
+**Bonus:**
+
+3. Write a spark character frequency program of Spark Streaming received from a data server listening on a TCP socket.
+
+4. Use the inverted index source code and apply window operation by specifying length/interval and join transformations (
+
+
 **Features:** 
 
-**Scaling:** Spark Streaming can easily scale to hundreds of nodes.
+1. **Scaling:** Spark Streaming can easily scale to hundreds of nodes.
 
-**Speed:** It achieves low latency.
+2. **Speed:** It achieves low latency.
 
-**Fault Tolerance:** Spark has the ability to efficiently recover from failures.
+3. **Fault Tolerance:** Spark has the ability to efficiently recover from failures.
 
-**Integration:** Spark integrates with batch and real-time processing.
+4. **Integration:** Spark integrates with batch and real-time processing.
 
-**Business Analysis:** Spark Streaming is used to track the behavior of customers which can be used in business analysis.
+5. **Business Analysis:** Spark Streaming is used to track the behavior of customers which can be used in business analysis.
 
 **Output:**
 
@@ -57,3 +64,5 @@
 https://www.edureka.co/blog/spark-streaming/#What_Is_Streaming
 
 https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
+
+https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html#overview
