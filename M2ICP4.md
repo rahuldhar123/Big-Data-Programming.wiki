@@ -26,32 +26,34 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.1.PNG)
+**Part-2**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/2.3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/2.2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/2.1.PNG)
+
+**Part-3:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/3.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/3.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/3.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/3.4.PNG)
 
 **Configurations:**
 
-1. Install spark locally from the link : http://spark.apache.org/downloads.html
 
-2. Download the winutils.exe file
-
-3. Set path in the environment variables.
-
-4. Download pycharm IDE and install all necessary packages like pyspark,numpy and pandas.
 
 **Limitations:**
 
-1. The compiler is not able to catch errors as the code refers to data attribute names. Errors are detected during the run time after the creation of query plans.
 
-2. It works better with Scala and very limited with Java.
 
 **References:**
 
-1. https://spark.apache.org/docs/latest/sql-programming-guide.html
+https://www.edureka.co/blog/spark-streaming/#What_Is_Streaming
 
-2. https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.htm
+https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
