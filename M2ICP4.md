@@ -33,6 +33,10 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.2.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/1.4.PNG)
+
 **Part-2**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP4/spark-streaming/Screenshots/2.3.PNG)
