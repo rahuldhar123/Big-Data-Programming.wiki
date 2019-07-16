@@ -77,7 +77,11 @@
 
 **Limitations:**
 
+1. Apache Spark GraphX is based on Spark’s RDD’s. RDDs are immutable.
 
+2. Apache Spark GraphX is ment to execute graph statistical functions such as PageRank. It is not ment to store and query information such as names and addresses.
+
+3. It doesn't support interactive web based user interface
 
 **References:**
 
