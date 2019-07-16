@@ -37,33 +37,41 @@
 
 **Features:** 
 
+1. Speed: GraphX competes on performance with the fastest graph systems while retaining Spark's flexibility, fault tolerance, and ease of use.
 
+2. Community: Graph X is developed as part of the Apache Spark project. It thus gets tested and updated with each Spark release.
+
+3. Algorithms
+
+4. Flexibility
 
 **Output:**
 
 **Part-1:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/7.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/8.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/9.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/10.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/11.PNG)
 
 **Bonus**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/7.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP5/screenshots/7.PNG)
 
 
 
 **Configurations:**
 
-• Go https://joncraton.org/files/nc111nt.zip
+• Download the jar file and place it in the project directory from the link: https://spark-packages.org/package/graphframes/graphframes
 
-• Unzip the files and use nc as password
-
-• Go to environment variables 
-
-• Select Path and Add new path as you location to netcat folder.
-
-• Open command line
-
-• Type nc to check either netcat is working or not
+• Update the same version in the build.sbt file
 
 **Limitations:**
 
