@@ -18,7 +18,6 @@
 
 2.Apply BFS algorithm
 
-
 **Features:** 
 
 1. Speed: GraphX competes on performance with the fastest graph systems while retaining Spark's flexibility, fault tolerance, and ease of use.
@@ -33,9 +32,22 @@
 
 **Part-1:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/4.1.PNG)
+
 
 **Bonus**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/bonus-1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP6/Screenshots/Bonus-2.PNG)
 
 **Configurations:**
 
