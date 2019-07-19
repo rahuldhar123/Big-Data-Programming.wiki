@@ -24,9 +24,7 @@ c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the resu
 
 •	**Spark Streaming Task:** Perform Word-Count on Twitter Streaming Data using Spark.
 
-•       **Spark Graphx Task:**
-
-Perform the following tasks by choosing one of the datasets provided.
+•       **Spark Graphx Task:** Perform the following tasks by choosing one of the datasets provided.
 
 a.Perform Page Rank
 
@@ -38,9 +36,17 @@ b.State importance of using graphx on the chosen dataset
 
 **Task-1:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-1/lab21CommonFriendsCode.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-1/lab21CommonFriendsoutput.PNG)
 
 **Task-2:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
 
 **Task-3:**
 
