@@ -36,7 +36,7 @@ b.State importance of using graphx on the chosen dataset
 
 **Task-1:**
 
-**Approach: ** First, take the input as discussed in the use case as "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" Then in map phase find the mutual friends of two people. Group them based on the mutual pair key and finally reduce them to get the mutual friends list.
+**Approach:** First, take the input as discussed in the use case as "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" Then in map phase find the mutual friends of two people. Group them based on the mutual pair key and finally reduce them to get the mutual friends list.
 
 Create a mapper class as shown in the code snippet below. Each line of the input file is split based on "". Then its length is computed = 2, where the first part is source or base user and the rest of the split is considered as list of friends of the user. Then the keys are prepared as (A,B) or (B,A) based on the integer values of A & B in the input.
 
@@ -86,7 +86,7 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/11.PNG)
 
-1. Find the host country and the top 10 highest no. of total goals scored
+**1. Find the host country and the top 10 highest no. of total goals scored**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/12.PNG)
 
@@ -94,19 +94,19 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/14.PNG)
 
-2. Find the year where hosting country = winning country
+**2. Find the year where hosting country = winning country**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/15.PNG)
 
-3. Find the world cup matches details for the years ending in Zero
+**3. Find the world cup matches details for the years ending in Zero**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/16.PNG)
 
-4. Find the statistics of world cup 2014
+**4. Find the statistics of world cup 2014**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/17.PNG)
 
-5. Find the years, details in which maximun(64) no. of matches were played
+**5. Find the years, details in which maximun(64) no. of matches were played**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/18.PNG)
 
