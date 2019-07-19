@@ -112,15 +112,37 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 **Task-3:**
 
+**Approach:** We create a streaming context on a host and bind it to an available port and send the streaming context on it. Once the receiver starts listening to the same port, then the data is sent across. On this data we perform the word count to get the results.
+
+Binding a stream using " s.bind((host, port))". Establish the connection "c, addr = s.accept() ". Now send the data as in "sendData(c)".
+
+Inside on_Data() : separate the twitter text and encode them before sending - self.client_socket.send(msg['text'].encode('utf-8'))
+
+**Twitter Streaming Class:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingCode1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingCode2.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingoutput.PNG)
 
+
+**Listening Class and WordCount:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22WordCountCode.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22WordCount.PNG)
+
+Set the authentication credentials given below
+
+1. consumer_key
+2. consumer_secret
+3. access_token
+4. access_secret
+
+auth = OAuthHandler(consumer_key, consumer_secret) auth.set_access_token(access_token, access_secret)
+
+in send_data() : type the below code to get twitter streams. I have filtered the tweets based on 'fifa' auth = OAuthHandler(consumer_key, consumer_secret) auth.set_access_token(access_token, access_secret).
 
 **Task-4:**
 
