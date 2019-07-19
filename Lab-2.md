@@ -116,7 +116,35 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 **Configurations**
 
+1. Install spark locally from the link : http://spark.apache.org/downloads.html
 
+2. Download the winutils.exe file
+
+3. Set path in the environment variables.
+
+**Spark DataFrames:**
+
+1. Download pycharm IDE and install all necessary packages like pyspark,numpy and pandas.
+
+**Spark Streaming:**
+
+Go https://joncraton.org/files/nc111nt.zip
+
+• Unzip the files and use nc as password
+
+• Go to environment variables
+
+• Select Path and Add new path as you location to netcat folder.
+
+• Open command line
+
+• Type nc to check either netcat is working or not
+
+**Spark GraphX:**
+
+1. Download the jar file and place it in the project directory from the link: https://spark-packages.org/package/graphframes/graphframes
+
+2. Update the same version in the build.sbt file
 
 **Limitations:**
 
@@ -152,32 +180,7 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 3. It doesn't support interactive web based user interface
 
-
-**Contributions:** ( Querries numbers are according to the [Querries.txt](https://github.com/rahuldhar123/Big-Data-Programming/blob/master/Lab-1/Hive%20queries.txt) file)
-
-Rahul Dhamerla-7:
-
-1. Mapper part of MutualFriend task
-
-2.Hive: 1,4,6
-
-3.solr:2,4,5
-
-Kruthika Channappa-1:
-
-1. Reducer part of MutualFriend Task and MultipleOutput functionality in counting and summing
-
-2.Hive: 2,5,10
-
-3.solr: 1,3,6,8
-
-Venkata Sai Kumar Seelapureddy-27:
-
-1.Mapper (Mutltiple inputs) and reducer part of count and summing task
-
-2.Hive: 1,3,6,9
-
-3.solr: 7,9,10
+**Contributions:** 
 
 **References**
 
