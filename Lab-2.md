@@ -120,6 +120,38 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 **Limitations:**
 
+**Apache Spark:**
+
+1. No support for real-time processing
+
+2. Problem with small file, no dedicated File management system, Expensive.
+
+**Spark DataFrames:**
+
+1. The compiler is not able to catch errors as the code refers to data attribute names. Errors are detected during the run time after the creation of query plans.
+
+2. It works better with Scala and very limited with Java.
+
+**Spark Streaming** 
+
+1. No Support for Real-time Processing
+
+2. Problem arises with Small Files
+
+3. Expensive
+
+4. Latency
+
+5. Manual Optimization
+
+**Spark GraphX:**
+
+1. Apache Spark GraphX is based on Spark’s RDD’s. RDDs are immutable.
+
+2. Apache Spark GraphX is ment to execute graph statistical functions such as PageRank. It is not ment to store and query information such as names and addresses.
+
+3. It doesn't support interactive web based user interface
+
 
 **Contributions:** ( Querries numbers are according to the [Querries.txt](https://github.com/rahuldhar123/Big-Data-Programming/blob/master/Lab-1/Hive%20queries.txt) file)
 
@@ -149,9 +181,16 @@ Venkata Sai Kumar Seelapureddy-27:
 
 **References**
 
-1. https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
+1. https://spark.apache.org/docs/latest/graphx-programming-guide.html
 
-2. https://hive.apache.org/
+2. https://www.edureka.co/blog/spark-graphx/
 
-3. https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
+3. https://spark.apache.org/documentation.html
+
+4. https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.html
+
+5. https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
+
+6. https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html#overview
+
 
