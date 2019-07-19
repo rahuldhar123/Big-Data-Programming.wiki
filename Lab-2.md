@@ -84,23 +84,29 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/10.PNG)
 
-1. Find the host country and the top 10 highest no. of total goals scored
-
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/11.PNG)
+
+1. Find the host country and the top 10 highest no. of total goals scored
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/12.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/13.PNG)
 
-2. Find the year where hosting country = winning country
-
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/14.PNG)
+
+2. Find the year where hosting country = winning country
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/15.PNG)
 
+3. Find the world cup matches details for the years ending in Zero
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/16.PNG)
 
+4. Find the statistics of world cup 2014
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/17.PNG)
+
+5. Find the years, details in which maximun(64) no. of matches were played
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/18.PNG)
 
