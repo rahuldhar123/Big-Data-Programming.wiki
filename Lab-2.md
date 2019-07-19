@@ -15,139 +15,26 @@
 •	**Facebook-Mutual Friend:** Implement Map Reduce algorithm for finding Facebook common friends problem and run the Map Reduce job on Apache Spark. Write a report including your algorithm and result screenshots..
 
 •	**Spark Data Frames**: 
+
 a.Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
 
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 
 c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
-•	
 
-     c. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.
+•	**Spark Streaming Task:** Perform Word-Count on Twitter Streaming Data using Spark.
 
-2.	**Solr Use-case:**
+•         **Spark Graphx Task: **
 
-     a.	create a Solr Collection including our own Field Types
+Perform the following tasks by choosing one of the datasets provided.
 
-     b.	Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box. Implement at least 5 nested queries among the 10. 
+a.Perform Page Rank
 
-     c.	Record the time execution for the queries.
+b.State importance of using graphx on the chosen dataset
 
 **Youtube Link:** 
 
 **Approaches/Methods:**
-
-**Usecase-1:** Assume the friends are stored as Person -> [List of Friends], our friends list is then
-
-A -> B C D,
-
-B -> A C D E,
-
-C -> A B D E,
-
-D -> A B C E,
-
-E -> A B C D 
-
-The result after reduction is:
-
-(A B) -> (C D),
-
-(A C) -> (B D),
-
-(A D) -> (B C),
-
-(B C) -> (A D E),
-
-(B D) -> (A C E),
-
-(B E) -> (C D),
-
-(C D) -> (A B E),
-
-(C E) -> (B D),
-
-(D E) -> (B C).
-
-
-•	When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
-
-**Mapper:**
-
-Made a mapper class as demonstrated as follows. Each line of the info record is divided based on "tab". The first part is the one with friends i.e the base user and the second part represents the list of friends which are separated by "," hence partitions=2.
-
-**Reducer:**
-
-In the reducer part, the data is processed in the key and value pairs i.e  base user and list of friends which is reduced to find the user and their mutual friends. Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation. A main method which is used to set mapper and reducer class which takes the input and produces the output.
-
-**Input:**
-
-
-
-**Output:**
-
-
-
-**Usecase-2:**
-
-**Input:**
-
-
-**Output:**
-
-
-**Usecase-3:**
-
-**Hive:**
-
-**Query-1:** 
-
-
-
-**Query-2:** 
-
-
-
-
-
-**Query-3:** 
-
-
-
-
-**Query-4:** 
-
-
-
-**Query-5:** 
-
-
-
-
-
-**Query-6:** 
-
-
-
-
-
-**Query-7:** 
-
-
-**Query-8:** 
-
-
-
-
-
-**Query-9:** 
-
-
-
-
-
-**Query-10**: 
-
-
 
 
 
