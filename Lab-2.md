@@ -50,6 +50,20 @@ A main method which acts as a driver to set mapper and reducer class which takes
 
 **Task-2:**
 
+**Approach:** We have considered fifa dataset and performed certain operation and queries on RDD and DataFrame and compared the results.
+
+Initially, We load the fifa WorldCupMatches.csv and find the details regarding attendance, summary, semi-final games, 2014 worldcup.
+
+We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results.
+
+**Steps followed:**
+
+1.Creating data frame
+
+2.Changing StructType
+
+3.Performing filter,groupby,crosstab,dropna etc
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/2.PNG)
