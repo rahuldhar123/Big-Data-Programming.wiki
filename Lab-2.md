@@ -80,6 +80,16 @@ b.State importance of using graphx on the chosen dataset
 
 **Task-3:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingCode1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingCode2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22TwitterStreamingoutput.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22WordCountCode.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-3/lab22WordCount.PNG)
+
 **Task-4:**
 
 **Configurations**
