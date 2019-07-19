@@ -44,9 +44,39 @@ b.State importance of using graphx on the chosen dataset
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/5.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/6.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/7.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/8.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/9.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/10.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/11.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/12.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/13.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/14.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/15.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/16.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/17.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-2/18.PNG)
 
 **Task-3:**
 
