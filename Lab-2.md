@@ -12,17 +12,15 @@
 
 **Assignment:**
 
-•	**Facebook-Mutual Friend:** Implement Map Reduce algorithm for finding Facebook common friends’ problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram as shown in Lesson Plan 2:Write a report including algorithm and result screenshots.
+•	**Facebook-Mutual Friend:** Implement Map Reduce algorithm for finding Facebook common friends problem and run the Map Reduce job on Apache Spark. Write a report including your algorithm and result screenshots..
 
-•	**Use Case: Counting and Summing:** There is a number of documents where each document is a set of terms. It is required to calculate a total number of occurrences of each term in all documents. Alternatively, it can be an arbitrary function of the terms. For instance, there is a log file where each record contains a response time and it is required to calculate an average response time. Implement Map-Reduce algorithm.
+•	**Spark Data Frames**: 
+a.Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
 
-•	**Considering one of the given use cases:**
+b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
 
-1.	**Hive Use-case:**
-
-     a. Create a Hive Table including Complex Data Types
-
-     b. Use built-in functions in your queries
+c.Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
+•	
 
      c. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.
 
