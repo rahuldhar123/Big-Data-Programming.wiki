@@ -214,6 +214,16 @@ Go https://joncraton.org/files/nc111nt.zip
 
 **Contributions:** 
 
+For the Lab Assignment-2, we 3 collaborated to complete 4 tasks. Initially for task-1, the logic implementation was done and it was divided among 2 people i.e; (Sai Kumar, Kruthika Channappa).
+
+For task-2, Rahul Dhamerla worked on creation dataframes and implementation of queries. kruthika Channappa(30%) helped in writing queries on Spark RDD's.
+
+For task-3,streaming and wordCount implementation was done by Rahul Dhamerla and Sai Kumar.
+
+For task-4, by using Nashville-meetup dataset we have performed Page rank and showed the importance of using GraphX. This task was completed by Sai Kumar and Kruthika.
+
+All 3 of us collaborated to complete the documentation.
+
 **References**
 
 1. https://spark.apache.org/docs/latest/graphx-programming-guide.html
