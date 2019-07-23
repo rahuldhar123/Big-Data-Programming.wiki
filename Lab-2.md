@@ -4,11 +4,11 @@
 
 **Team Members:**
 
-1. Rahul Dhamerla
+1. Rahul Dhamerla - 7
 
-2. Kruthika Basvankote Channappa
+2. Kruthika Basvankote Channappa - 1
 
-3. Venkata Sai Kumar Seelapureddy
+3. Venkata Sai Kumar Seelapureddy - 27
 
 **Assignment:**
 
