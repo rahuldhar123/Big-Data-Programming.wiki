@@ -148,9 +148,11 @@ in send_data() : type the below code to get twitter streams. I have filtered the
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/4.PNG)
 
 **Configurations**
 
