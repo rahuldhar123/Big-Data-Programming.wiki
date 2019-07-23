@@ -32,6 +32,11 @@ b.State importance of using graphx on the chosen dataset
 
 **Youtube Link:** 
 
+[https://www.youtube.com/watch?v=GgFkjj2rYb4](link-1)
+
+[https://www.youtube.com/watch?v=dJc5ZvoygdU](link-2)
+
+
 **Approaches/Methods:**
 
 **Task-1:**
