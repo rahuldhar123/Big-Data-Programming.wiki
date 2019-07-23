@@ -13,6 +13,8 @@ Implement the following:
 **Features:** 
 
 
+
+
 **Output:**
 
 **Classification:**
@@ -29,6 +31,9 @@ Implement the following:
 
 **Configurations:**
 
+1. Install Pycharm IDE
+
+2. Setup the project and install the necessary packages and libraries like numpy, pandas etc.
 
 
 **Limitations:**
@@ -37,7 +42,8 @@ Implement the following:
 
 **References:**
 
+http://spark.apache.org/docs/1.4.1/mllib-guide.html
 
-
+http://www.slideshare.net/jeykottalam/mllib
 
 
