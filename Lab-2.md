@@ -146,6 +146,8 @@ in send_data() : type the below code to get twitter streams. I have filtered the
 
 **Task-4:**
 
+Select the appropriate columns and create vertices and edges with id and source, destination respectively. Create the Graph using those vertices and edges. Apply PageRank on both vertices and edges separately.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/Lab-2/Screenshots/task-4/2.PNG)
