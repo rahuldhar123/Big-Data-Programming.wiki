@@ -29,28 +29,49 @@ Implement the following:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.2.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.4.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/3.1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/3.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/3.3.PNG)
+
 
 **Clustering:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.5.PNG)
 
 
 **Regression:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.3.PNG)
 
 
 **Configurations:**
