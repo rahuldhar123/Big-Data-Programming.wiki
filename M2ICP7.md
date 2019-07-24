@@ -27,11 +27,15 @@ Implement the following:
 
 **Classification:**
 
+**1. Naive Bayes:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.2.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/1.3.PNG)
+
+**2. Decision Tree:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.1.PNG)
 
@@ -40,6 +44,8 @@ Implement the following:
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.3.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/2.4.PNG)
+
+**3. Random Forest:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/3.1.PNG)
 
@@ -50,6 +56,8 @@ Implement the following:
 
 **Clustering:**
 
+**K-Means:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.2.PNG)
@@ -58,6 +66,8 @@ Implement the following:
 
 **Regression:**
 
+**Linear Regression:**
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.2.PNG)
@@ -65,6 +75,8 @@ Implement the following:
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.3.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.4.PNG)
+
+**Logistic Regression **
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.1.PNG)
 
