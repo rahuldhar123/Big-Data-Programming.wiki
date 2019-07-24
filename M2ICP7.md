@@ -56,16 +56,15 @@ Implement the following:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.3.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.4.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/4.5.PNG)
-
-
 **Regression:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.1.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.4.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.1.PNG)
 
