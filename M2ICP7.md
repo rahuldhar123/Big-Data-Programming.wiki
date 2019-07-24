@@ -14,11 +14,11 @@ Implement the following:
 
 1. summary statistics
 
-2.Correlations.
+2. Correlations.
 
-3.Stratified Sampling
+3. Stratified Sampling
 
-4.Hypothesis testing
+4. Hypothesis testing
 
 5. random data generation.
 
@@ -94,7 +94,7 @@ Implement the following:
 
 **Limitations:**
 
-
+Generally, Spark ML Lib is not production ready.
 
 **References:**
 
