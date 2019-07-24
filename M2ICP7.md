@@ -12,7 +12,15 @@ Implement the following:
 
 **Features:** 
 
+1. summary statistics
 
+2.Correlations.
+
+3.Stratified Sampling
+
+4.Hypothesis testing
+
+5. random data generation.
 
 
 **Output:**
