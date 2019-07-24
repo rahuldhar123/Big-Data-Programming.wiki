@@ -76,7 +76,7 @@ Implement the following:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/5.4.PNG)
 
-**Logistic Regression **
+**Logistic Regression**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.1.PNG)
 
@@ -84,13 +84,11 @@ Implement the following:
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP7/screenshots/6.3.PNG)
 
-
 **Configurations:**
 
 1. Install Pycharm IDE
 
 2. Setup the project and install the necessary packages and libraries like numpy, pandas etc.
-
 
 **Limitations:**
 
